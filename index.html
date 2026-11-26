@@ -1,0 +1,1654 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Birthday Neruuu🤍</title>
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Playfair Display, Quicksand, Caveat -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Quicksand:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            display: ['"Playfair Display"', 'Georgia', 'serif'],
+            sans: ['"Quicksand"', 'system-ui', 'sans-serif'],
+            hand: ['"Caveat"', 'cursive'],
+          },
+          colors: {
+            blush: '#fdf2f4',
+            cream: '#fffaf6',
+            roseDeep: '#9e2a47',
+            roseMid: '#c44b68',
+            goldSoft: '#d8b279',
+            goldLight: '#f3e1c0',
+          },
+        },
+      },
+    };
+  </script>
+  <style>
+    /* Soft blush-pink, rose, and cream romantic background */
+    body {
+      font-family: 'Quicksand', system-ui, sans-serif;
+      background:
+        radial-gradient(circle at 14% 12%, rgba(255, 238, 224, 0.88) 0%, transparent 46%),
+        radial-gradient(circle at 86% 16%, rgba(250, 212, 224, 0.85) 0%, transparent 46%),
+        radial-gradient(circle at 50% 92%, rgba(246, 222, 200, 0.6) 0%, transparent 52%),
+        linear-gradient(160deg, #fffaf6 0%, #fcecef 52%, #f7dfe6 100%);
+      color: #4a2330;
+      min-height: 100dvh;
+      overflow-x: hidden;
+    }
+
+    /* Ambient floating hearts & sparkles */
+    @keyframes floatUp {
+      0% {
+        transform: translateY(104vh) translateX(0px) rotate(0deg) scale(0.8);
+        opacity: 0;
+      }
+      12% {
+        opacity: 0.82;
+      }
+      85% {
+        opacity: 0.65;
+      }
+      100% {
+        transform: translateY(-12vh) translateX(24px) rotate(220deg) scale(1.06);
+        opacity: 0;
+      }
+    }
+
+    @keyframes confettiFall {
+      0% {
+        transform: translateY(-10vh) translateX(0px) rotate(0deg) scale(0.9);
+        opacity: 0;
+      }
+      10% {
+        opacity: 1;
+      }
+      85% {
+        opacity: 0.9;
+      }
+      100% {
+        transform: translateY(105vh) translateX(28px) rotate(400deg) scale(1);
+        opacity: 0;
+      }
+    }
+
+    @keyframes glowPulse {
+      0%, 100% {
+        transform: scale(1);
+        box-shadow: 0 0 22px rgba(216, 178, 121, 0.42), 0 12px 28px -8px rgba(158, 42, 71, 0.36);
+      }
+      50% {
+        transform: scale(1.05);
+        box-shadow: 0 0 36px rgba(216, 178, 121, 0.7), 0 16px 34px -8px rgba(158, 42, 71, 0.48);
+      }
+    }
+
+    @keyframes fadeSlideUp {
+      0% {
+        opacity: 0;
+        transform: translateY(18px) scale(0.97);
+      }
+      100% {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+      }
+    }
+
+    @keyframes polaroidReveal {
+      0% {
+        opacity: 0;
+        transform: perspective(900px) rotateY(-10deg) translateY(20px) scale(0.95);
+      }
+      100% {
+        opacity: 1;
+        transform: perspective(900px) rotateY(0deg) translateY(0) scale(1);
+      }
+    }
+
+    .particle {
+      position: fixed;
+      top: 0;
+      pointer-events: none;
+      z-index: 1;
+      animation: floatUp linear forwards;
+      will-change: transform, opacity;
+      user-select: none;
+    }
+
+    .confetti-piece {
+      position: fixed;
+      top: 0;
+      pointer-events: none;
+      z-index: 35;
+      animation: confettiFall ease-in forwards;
+      will-change: transform, opacity;
+      user-select: none;
+    }
+
+    .animate-fade-slide {
+      animation: fadeSlideUp 0.48s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+
+    .animate-polaroid-reveal {
+      animation: polaroidReveal 0.56s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+
+    .animate-glow-pulse {
+      animation: glowPulse 2.8s ease-in-out infinite;
+    }
+
+    /* Glassmorphism card with warm rose-gold trim */
+    .glass-card {
+      background: rgba(255, 252, 250, 0.9);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border: 1px solid rgba(226, 189, 173, 0.58);
+      box-shadow:
+        0 22px 52px -18px rgba(128, 36, 58, 0.16),
+        0 4px 16px -4px rgba(185, 140, 88, 0.12),
+        inset 0 1px 0 rgba(255, 255, 255, 0.88);
+    }
+
+    /* Polaroid Frame Aesthetic */
+    .polaroid-frame {
+      background: linear-gradient(180deg, #ffffff 0%, #fffdf9 100%);
+      padding: 14px 14px 22px 14px;
+      border-radius: 18px;
+      border: 1px solid rgba(226, 194, 170, 0.72);
+      box-shadow:
+        0 22px 44px -16px rgba(105, 32, 50, 0.2),
+        0 6px 14px -4px rgba(105, 32, 50, 0.08);
+      position: relative;
+    }
+
+    /* Hero Birthday Photo Polaroid inside Final Celebration Card */
+    .hero-polaroid-frame {
+      background: linear-gradient(180deg, #ffffff 0%, #fff9fa 100%);
+      padding: 10px 10px 14px 10px;
+      border-radius: 20px;
+      border: 1.5px solid rgba(235, 186, 198, 0.88);
+      box-shadow:
+        0 16px 34px -14px rgba(148, 35, 64, 0.22),
+        0 4px 12px -4px rgba(185, 140, 88, 0.14);
+      position: relative;
+    }
+
+    /* Translucent washi tape accent on Polaroids */
+    .polaroid-tape {
+      position: absolute;
+      top: -11px;
+      left: 50%;
+      transform: translateX(-50%) rotate(-2deg);
+      width: 82px;
+      height: 22px;
+      background: linear-gradient(90deg, rgba(243, 225, 192, 0.85), rgba(246, 211, 218, 0.85));
+      border: 1px solid rgba(216, 178, 121, 0.45);
+      border-radius: 4px;
+      backdrop-filter: blur(4px);
+      box-shadow: 0 2px 6px rgba(120, 60, 70, 0.08);
+      pointer-events: none;
+    }
+
+    /* Romantic Deep Burgundy / Rose Primary Button */
+    .btn-rose-gold {
+      background: linear-gradient(135deg, #b93b5a 0%, #942340 62%, #7d1b36 100%);
+      border: 1px solid rgba(243, 225, 192, 0.45);
+      box-shadow: 0 12px 26px -8px rgba(148, 35, 64, 0.48);
+      transition: transform 0.2s ease, box-shadow 0.2s ease, filter 0.2s ease;
+    }
+
+    .btn-rose-gold:hover {
+      filter: brightness(1.06);
+      transform: translateY(-2px);
+      box-shadow: 0 16px 30px -8px rgba(148, 35, 64, 0.56);
+    }
+
+    .btn-rose-gold:active {
+      transform: translateY(0) scale(0.98);
+    }
+
+    /* Horizontal snap gallery scrollbar */
+    .gallery-scroll {
+      scrollbar-width: thin;
+      scrollbar-color: rgba(196, 75, 104, 0.35) transparent;
+    }
+
+    .gallery-scroll::-webkit-scrollbar {
+      height: 6px;
+    }
+
+    .gallery-scroll::-webkit-scrollbar-thumb {
+      background: rgba(196, 75, 104, 0.35);
+      border-radius: 9999px;
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-rose-200 selection:text-rose-950">
+  <!-- Floating Hearts & Sparkles Background Layer -->
+  <div id="ambient-layer" aria-hidden="true" class="fixed inset-0 pointer-events-none overflow-hidden z-0"></div>
+
+  <!-- Toast Notification Layer -->
+  <div id="toast-container" class="fixed bottom-5 left-1/2 -translate-x-1/2 z-[70] flex flex-col items-center gap-2 pointer-events-none px-4 w-full max-w-sm"></div>
+
+  <!-- Hidden Quick-Upload File Input (for Final Page Hero Photo & 5 Memory Polaroids) -->
+  <input id="quick-photo-input" type="file" accept="image/*" class="hidden" />
+
+  <!-- Top Utility Bar -->
+  <header class="relative z-20 max-w-xl mx-auto px-4 pt-4 pb-1 flex items-center justify-between gap-2">
+    <button
+      id="open-edit-btn"
+      type="button"
+      class="inline-flex items-center gap-2 px-3.5 py-2 rounded-full bg-white/90 hover:bg-white text-rose-900 text-xs sm:text-sm font-semibold shadow-sm border border-rose-200/80 hover:border-amber-300/80 transition cursor-pointer"
+    >
+      <span>Add Photos / Edit 📷</span>
+    </button>
+
+    <div class="flex items-center gap-2 ml-auto">
+      <button
+        id="sound-toggle-btn"
+        type="button"
+        aria-label="Toggle Sound Effects"
+        title="Sound On / Off"
+        class="inline-flex items-center gap-1.5 px-3 py-2 rounded-full bg-white/90 hover:bg-white text-rose-900 text-xs font-semibold shadow-sm border border-rose-200/80 transition cursor-pointer"
+      >
+        <svg id="icon-sound-on" class="w-4 h-4 text-rose-700" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M15.536 8.464a5 5 0 010 7.072m2.828-9.9a9 9 0 010 12.728M5.586 15H4a1 1 0 01-1-1v-4a1 1 0 011-1h1.586l4.707-4.707C10.923 3.663 12 4.109 12 5v14c0 .891-1.077 1.337-1.707.707L5.586 15z" />
+        </svg>
+        <svg id="icon-sound-off" class="w-4 h-4 text-rose-400 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M5.586 15H4a1 1 0 01-1-1v-4a1 1 0 011-1h1.586l4.707-4.707C10.923 3.663 12 4.109 12 5v14c0 .891-1.077 1.337-1.707.707L5.586 15z" />
+          <path stroke-linecap="round" stroke-linejoin="round" d="M17 14l2-2m0 0l2-2m-2 2l-2-2m2 2l2 2" />
+        </svg>
+        <span id="sound-label" class="hidden sm:inline">Sound On</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Main Stage -->
+  <main id="app-stage" class="relative z-10 max-w-lg mx-auto px-4 pt-3 pb-14 min-h-[calc(100dvh-68px)] flex flex-col justify-center">
+    <!-- Rendered dynamically by JavaScript -->
+  </main>
+
+  <!-- Slide-Over Drawer / Modal: Add Photos & Edit -->
+  <div
+    id="customize-modal"
+    class="fixed inset-0 z-50 bg-rose-950/45 backdrop-blur-xs hidden justify-end"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="customize-modal-title"
+  >
+    <div class="bg-[#fffcf9] w-full max-w-lg h-full flex flex-col shadow-2xl border-l border-rose-200/80 animate-fade-slide">
+      <!-- Modal Header -->
+      <div class="px-5 py-4 border-b border-rose-100 bg-white/95 flex items-center justify-between gap-3">
+        <div>
+          <p class="text-[11px] font-bold uppercase tracking-[0.16em] text-amber-700">Personalize Keepsake</p>
+          <h2 id="customize-modal-title" class="font-display text-2xl font-bold text-rose-950">Add Photos &amp; Edit 📷</h2>
+        </div>
+        <button
+          id="close-edit-btn"
+          type="button"
+          aria-label="Close editor"
+          class="w-9 h-9 rounded-full bg-rose-50 hover:bg-rose-100 text-rose-800 flex items-center justify-center font-bold transition cursor-pointer"
+        >
+          ✕
+        </button>
+      </div>
+
+      <!-- Scrollable Form Body -->
+      <form id="customize-form" class="flex-1 overflow-y-auto p-5 space-y-5">
+        <!-- 1. TOP SECTION: Final Page Photo (Happy Birthday Neruuu🤍) -->
+        <div id="final-photo-editor-slot" class="rounded-2xl p-4 bg-white border-2 border-rose-200/90 shadow-sm space-y-3">
+          <!-- Rendered dynamically by renderFinalPhotoEditor() -->
+        </div>
+
+        <!-- 2. Ready-to-Share Export Card -->
+        <div class="rounded-2xl p-4 bg-gradient-to-br from-rose-50 via-amber-50/60 to-rose-50 border border-amber-200/80 space-y-3">
+          <div class="flex items-start gap-3">
+            <span class="text-xl">🎁</span>
+            <div class="text-xs text-rose-900/90 leading-relaxed">
+              <p class="font-bold text-rose-950 text-sm mb-0.5">Ready to send to Neruuu🤍</p>
+              <p>Downloads a standalone <code class="font-semibold">Happy-Birthday-Neruuu.html</code> file with the Final Page Birthday Photo and all 5 Memory photos embedded inside, and the edit buttons cleanly hidden.</p>
+            </div>
+          </div>
+          <button
+            id="download-html-btn"
+            type="button"
+            class="btn-rose-gold w-full py-3 px-4 rounded-xl text-white font-semibold text-xs sm:text-sm tracking-wide flex items-center justify-center gap-2 cursor-pointer"
+          >
+            <span>Download Ready-to-Share HTML 💾</span>
+          </button>
+        </div>
+
+        <!-- 3. General Texts -->
+        <div class="space-y-3 bg-white p-4 rounded-2xl border border-rose-100 shadow-xs">
+          <p class="text-xs font-bold uppercase tracking-wider text-rose-800">Welcome &amp; Final Message</p>
+          <div>
+            <label for="edit-title" class="block text-xs font-semibold text-rose-900 mb-1">Main Heading</label>
+            <input
+              id="edit-title"
+              type="text"
+              class="auto-save-input w-full px-3 py-2 rounded-xl border border-rose-200 bg-rose-50/30 text-sm text-rose-950 focus:outline-none focus:ring-2 focus:ring-rose-400"
+            />
+          </div>
+          <div>
+            <label for="edit-subtitle" class="block text-xs font-semibold text-rose-900 mb-1">Welcome Subtitle</label>
+            <input
+              id="edit-subtitle"
+              type="text"
+              class="auto-save-input w-full px-3 py-2 rounded-xl border border-rose-200 bg-rose-50/30 text-sm text-rose-950 focus:outline-none focus:ring-2 focus:ring-rose-400"
+            />
+          </div>
+          <div>
+            <label for="edit-closing" class="block text-xs font-semibold text-rose-900 mb-1">Final Celebration Message</label>
+            <textarea
+              id="edit-closing"
+              rows="3"
+              class="auto-save-input w-full px-3 py-2 rounded-xl border border-rose-200 bg-rose-50/30 text-sm text-rose-950 focus:outline-none focus:ring-2 focus:ring-rose-400"
+            ></textarea>
+          </div>
+        </div>
+
+        <!-- 4. 5 Memories Editor Container -->
+        <div class="space-y-4">
+          <div class="flex items-center justify-between">
+            <p class="text-xs font-bold uppercase tracking-wider text-rose-800">5 Memories (Photos, Questions &amp; Quotes)</p>
+            <span class="text-[11px] text-rose-600 font-medium">Auto-saved</span>
+          </div>
+          <div id="memories-editor-list" class="space-y-4"></div>
+        </div>
+      </form>
+
+      <!-- Modal Footer -->
+      <div class="px-5 py-3.5 border-t border-rose-100 bg-white/95 flex items-center justify-between gap-3">
+        <button
+          id="reset-defaults-btn"
+          type="button"
+          class="px-3.5 py-2.5 rounded-xl text-xs font-semibold text-rose-700 hover:bg-rose-50 border border-rose-200 transition cursor-pointer"
+        >
+          Reset Defaults
+        </button>
+        <button
+          id="save-changes-btn"
+          type="button"
+          class="btn-rose-gold px-5 py-2.5 rounded-xl text-xs sm:text-sm font-semibold text-white cursor-pointer"
+        >
+          Done &amp; Save ✨
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Polaroid Lightbox Modal (for reading full memories on Final Screen) -->
+  <div
+    id="lightbox-modal"
+    class="fixed inset-0 z-50 bg-rose-950/65 backdrop-blur-sm hidden items-center justify-center p-4"
+    role="dialog"
+    aria-modal="true"
+  >
+    <div id="lightbox-content" class="max-w-sm w-full animate-fade-slide"></div>
+  </div>
+
+  <script id="app-script">
+    /**
+     * Happy Birthday Neruuu🤍 — Interactive Romantic Birthday Keepsake
+     * Features:
+     *  - Welcome Screen, 5-Step Quiz + Polaroid Memory Reveal, Final Celebration Page
+     *  - Exact user-provided questions & quotes with classic options and playful dodging "No" on Q5
+     *  - Dedicated Final Page Polaroid Photo & 5 Memory Photos with client-side Canvas compression
+     *  - Auto-saved localStorage state & standalone READ_ONLY HTML export
+     */
+
+    // Export injection markers (replaced automatically during Ready-to-Share HTML export)
+    const EMBEDDED_CONFIG = /*__EMBEDDED_CONFIG_START__*/null/*__EMBEDDED_CONFIG_END__*/;
+    const READ_ONLY = /*__READ_ONLY_START__*/false/*__READ_ONLY_END__*/;
+    const STORAGE_KEY = 'happy_birthday_neruuu_keepsake_v4';
+
+    // Exact original questions, exact original quotes, and classic options
+    const DEFAULT_STATE = {
+      title: 'Happy Birthday Neruuu🤍',
+      subtitle: 'A little birthday surprise crafted with love, just for you...',
+      closingMessage:
+        'May this new year of your life be wrapped in warmth, gentle peace, endless laughter, and every single dream your heart holds. Thank you for being you, Neruuu🤍.',
+      finalPhoto: null,
+      steps: [
+        {
+          id: 1,
+          icon: '✨',
+          caption: 'Memory 01 • Brighter Days',
+          question: 'Do you know what makes an ordinary day feel really special?',
+          options: ['Yes 🤍', 'Tell me! ✨'],
+          quote:
+            'Happy birthday! Thank you for being the kind of person who makes every ordinary day feel a little brighter just by being in it.',
+          photo: null,
+        },
+        {
+          id: 2,
+          icon: '🕊️',
+          caption: 'Memory 02 • Peace & Happiness',
+          question: "What do you think I'm wishing for you this birthday?",
+          options: ['Yes 🤍', 'Tell me! ✨'],
+          quote:
+            'Wishing you the happiest of birthdays. I hope this year brings you as much peace and happiness as your presence brings to the people around you.',
+          photo: null,
+        },
+        {
+          id: 3,
+          icon: '💌',
+          caption: 'Memory 03 • More Than You Know',
+          question: "Can I tell you a little something you probably don't know?",
+          options: ['Yes 🤍', 'Tell me! ✨'],
+          quote:
+            'Happy birthday to someone who has no idea how much they actually mean to me. Never stop being the amazing person you are.',
+          photo: null,
+        },
+        {
+          id: 4,
+          icon: '😊',
+          caption: 'Memory 04 • My Favorite Sight',
+          question: 'Can you guess what my favorite thing about you is?',
+          options: ['Yes 🤍', 'Tell me! ✨'],
+          quote:
+            "Another year older, and somehow you just keep getting more wonderful. Wishing you a day filled with everything that makes you smile—because it's easily my favorite sight.",
+          photo: null,
+        },
+        {
+          id: 5,
+          icon: '💫',
+          caption: 'Memory 05 • Forever Grateful',
+          question: 'Do you know what one of the best things that has ever happened to me is?',
+          options: ['Yes 🤍', 'No 🙈'],
+          hasDodgeNo: true,
+          quote:
+            'Happy birthday! You’re easily one of the best things that has happened to my life, and I’m just really glad I get to be a part of yours.',
+          photo: null,
+        },
+      ],
+    };
+
+    function cloneObj(obj) {
+      return JSON.parse(JSON.stringify(obj));
+    }
+
+    // Load saved state; gracefully migrates any previously uploaded photos while restoring exact defaults
+    function loadState() {
+      if (EMBEDDED_CONFIG && typeof EMBEDDED_CONFIG === 'object') {
+        return mergeWithDefaults(EMBEDDED_CONFIG);
+      }
+      try {
+        const rawV4 = localStorage.getItem(STORAGE_KEY);
+        if (rawV4) {
+          return mergeWithDefaults(JSON.parse(rawV4));
+        }
+        // Preserve already-uploaded photos from earlier storage versions if present
+        const legacyRaw =
+          localStorage.getItem('happy_birthday_neruuu_keepsake_v3') ||
+          localStorage.getItem('happy_birthday_neruuu_keepsake_v2');
+        if (legacyRaw) {
+          const prev = JSON.parse(legacyRaw);
+          const fresh = cloneObj(DEFAULT_STATE);
+          if (typeof prev.finalPhoto === 'string' && prev.finalPhoto.startsWith('data:image/')) {
+            fresh.finalPhoto = prev.finalPhoto;
+          }
+          if (Array.isArray(prev.steps)) {
+            fresh.steps.forEach((step, i) => {
+              const p = prev.steps[i]?.photo;
+              if (typeof p === 'string' && p.startsWith('data:image/')) {
+                step.photo = p;
+              }
+            });
+          }
+          return fresh;
+        }
+      } catch (err) {
+        console.warn('Could not load saved keepsake:', err);
+      }
+      return cloneObj(DEFAULT_STATE);
+    }
+
+    function mergeWithDefaults(saved) {
+      return {
+        title: saved.title || DEFAULT_STATE.title,
+        subtitle: saved.subtitle || DEFAULT_STATE.subtitle,
+        closingMessage: saved.closingMessage || DEFAULT_STATE.closingMessage,
+        finalPhoto:
+          typeof saved.finalPhoto === 'string' && saved.finalPhoto.startsWith('data:image/')
+            ? saved.finalPhoto
+            : null,
+        steps: DEFAULT_STATE.steps.map((defStep, i) => {
+          const s = (saved.steps && saved.steps[i]) || {};
+          return {
+            ...defStep,
+            caption: s.caption || defStep.caption,
+            question: s.question || defStep.question,
+            options: Array.isArray(s.options) && s.options.length === 2 ? s.options : [...defStep.options],
+            quote: s.quote || defStep.quote,
+            photo: typeof s.photo === 'string' && s.photo.startsWith('data:image/') ? s.photo : null,
+          };
+        }),
+      };
+    }
+
+    function saveState() {
+      if (READ_ONLY) return true;
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+        return true;
+      } catch (err) {
+        console.warn('Could not save to localStorage:', err);
+        showToast('Storage almost full—try smaller photos or download HTML 💾', true);
+        return false;
+      }
+    }
+
+    // Runtime App State
+    let state = loadState();
+    let currentView = 'welcome'; // 'welcome' | 'question' | 'memory' | 'final'
+    let currentStepIndex = 0;
+    let quickUploadTarget = null; // 'final' OR 0..4
+    let soundEnabled = true;
+    let audioCtx = null;
+
+    function escapeHtml(str) {
+      return String(str ?? '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#39;');
+    }
+
+    // Non-blocking toast message (never uses alert/confirm)
+    function showToast(message, isWarning = false) {
+      const container = document.getElementById('toast-container');
+      if (!container) return;
+      const toast = document.createElement('div');
+      toast.className = `px-4 py-2.5 rounded-full text-xs sm:text-sm font-semibold shadow-lg border backdrop-blur-md animate-fade-slide text-center ${
+        isWarning
+          ? 'bg-amber-50/95 text-amber-900 border-amber-300'
+          : 'bg-rose-900/92 text-rose-50 border-rose-300/40'
+      }`;
+      toast.textContent = message;
+      container.appendChild(toast);
+      setTimeout(() => {
+        toast.style.opacity = '0';
+        toast.style.transition = 'opacity 0.35s ease';
+        setTimeout(() => toast.remove(), 360);
+      }, 2500);
+    }
+
+    // Gentle Web Audio API chime synthesizer
+    function playChime(kind = 'soft') {
+      if (!soundEnabled) return;
+      try {
+        if (!audioCtx) {
+          const AudioCtx = window.AudioContext || window.webkitAudioContext;
+          if (!AudioCtx) return;
+          audioCtx = new AudioCtx();
+        }
+        if (audioCtx.state === 'suspended') {
+          audioCtx.resume();
+        }
+
+        const now = audioCtx.currentTime;
+        const melodies = {
+          soft: [523.25, 659.25], // C5 -> E5
+          reveal: [587.33, 739.99, 880.0], // D5 -> F#5 -> A5
+          playful: [466.16, 392.0], // Cheeky boop for dodging button
+          celebrate: [523.25, 659.25, 783.99, 1046.5], // C5 E5 G5 C6
+        };
+        const notes = melodies[kind] || melodies.soft;
+
+        notes.forEach((freq, idx) => {
+          const osc = audioCtx.createOscillator();
+          const gain = audioCtx.createGain();
+          osc.type = 'sine';
+          const start = now + idx * 0.085;
+          osc.frequency.setValueAtTime(freq, start);
+
+          gain.gain.setValueAtTime(0.0001, start);
+          gain.gain.exponentialRampToValueAtTime(0.06, start + 0.025);
+          gain.gain.exponentialRampToValueAtTime(0.0001, start + 0.38);
+
+          osc.connect(gain);
+          gain.connect(audioCtx.destination);
+          osc.start(start);
+          osc.stop(start + 0.42);
+        });
+      } catch (_) {
+        // Ignore audio restrictions silently
+      }
+    }
+
+    // Client-side Canvas image compression for smooth localStorage & compact HTML export
+    function compressImageFile(file, maxDimension = 960, quality = 0.82) {
+      return new Promise((resolve, reject) => {
+        if (!file || !file.type.startsWith('image/')) {
+          reject(new Error('Please select a valid image file.'));
+          return;
+        }
+        const reader = new FileReader();
+        reader.onerror = () => reject(new Error('Could not read the image file.'));
+        reader.onload = (ev) => {
+          const img = new Image();
+          img.onerror = () => reject(new Error('Could not decode the image.'));
+          img.onload = () => {
+            let { width, height } = img;
+            if (width > maxDimension || height > maxDimension) {
+              if (width >= height) {
+                height = Math.round((height * maxDimension) / width);
+                width = maxDimension;
+              } else {
+                width = Math.round((width * maxDimension) / height);
+                height = maxDimension;
+              }
+            }
+            const canvas = document.createElement('canvas');
+            canvas.width = width;
+            canvas.height = height;
+            const ctx = canvas.getContext('2d');
+            ctx.fillStyle = '#fffaf6';
+            ctx.fillRect(0, 0, width, height);
+            ctx.drawImage(img, 0, 0, width, height);
+            resolve(canvas.toDataURL('image/jpeg', quality));
+          };
+          img.src = ev.target.result;
+        };
+        reader.readAsDataURL(file);
+      });
+    }
+
+    // Subtle floating heart & sparkle particles
+    function spawnAmbientParticle() {
+      const layer = document.getElementById('ambient-layer');
+      if (!layer) return;
+      const chars = ['🤍', '✨', '🌸', '🩷', '💫', '💕'];
+      const el = document.createElement('span');
+      el.className = 'particle';
+      el.textContent = chars[Math.floor(Math.random() * chars.length)];
+      const duration = 7 + Math.random() * 6;
+      el.style.left = `${Math.random() * 96}%`;
+      el.style.fontSize = `${12 + Math.random() * 11}px`;
+      el.style.animationDuration = `${duration}s`;
+      layer.appendChild(el);
+      setTimeout(() => el.remove(), duration * 1000 + 250);
+    }
+
+    // Gentle sparkle / heart confetti burst
+    function triggerConfettiShower(count = 20) {
+      const symbols = ['🤍', '✨', '🌸', '💖', '💕', '🎉'];
+      for (let i = 0; i < count; i++) {
+        setTimeout(() => {
+          const el = document.createElement('span');
+          el.className = 'confetti-piece';
+          el.textContent = symbols[i % symbols.length];
+          const dur = 2.4 + Math.random() * 2.0;
+          el.style.left = `${Math.random() * 96}%`;
+          el.style.fontSize = `${14 + Math.random() * 13}px`;
+          el.style.animationDuration = `${dur}s`;
+          document.body.appendChild(el);
+          setTimeout(() => el.remove(), dur * 1000 + 250);
+        }, i * 60);
+      }
+    }
+
+    // Dedicated Hero Polaroid Birthday Photo inside Final Celebration Card
+    function renderFinalHeroPhotoArea() {
+      const canEdit = !READ_ONLY;
+
+      // In Read-Only gift mode, omit empty placeholder if no photo was uploaded
+      if (!state.finalPhoto && !canEdit) {
+        return '';
+      }
+
+      if (state.finalPhoto) {
+        return `
+          <div class="my-5 mx-auto max-w-[280px] sm:max-w-[300px]">
+            <div class="hero-polaroid-frame">
+              <div class="polaroid-tape" aria-hidden="true"></div>
+              <div
+                ${canEdit ? 'data-quick-upload="final" role="button" tabindex="0" title="Tap to change Birthday Photo"' : ''}
+                class="${canEdit ? 'quick-upload-trigger cursor-pointer' : ''} relative w-full aspect-[4/4.2] rounded-xl overflow-hidden bg-rose-50 group"
+              >
+                <img
+                  src="${state.finalPhoto}"
+                  alt="Happy Birthday Neruuu🤍"
+                  class="w-full h-full object-cover transition duration-500 group-hover:scale-[1.03]"
+                />
+                ${
+                  canEdit
+                    ? `
+                  <span class="absolute bottom-2.5 right-2.5 px-2.5 py-1 rounded-full bg-white/90 text-rose-900 text-[11px] font-semibold shadow-md border border-rose-200/80 flex items-center gap-1">
+                    <span>📷</span>
+                    <span>Change</span>
+                  </span>
+                `
+                    : ''
+                }
+              </div>
+              <p class="font-hand text-xl font-bold text-rose-800 mt-2.5 leading-none">
+                Always &amp; Forever 🤍
+              </p>
+            </div>
+          </div>
+        `;
+      }
+
+      // Cute dashed rose-pink frame when in Edit mode
+      return `
+        <div class="my-5 mx-auto max-w-[280px] sm:max-w-[300px]">
+          <div class="hero-polaroid-frame">
+            <div class="polaroid-tape" aria-hidden="true"></div>
+            <div
+              data-quick-upload="final"
+              role="button"
+              tabindex="0"
+              class="quick-upload-trigger cursor-pointer hover:border-rose-400 hover:bg-rose-50/80 relative w-full aspect-[4/3.6] p-5 rounded-xl bg-gradient-to-br from-[#fff3f6] via-[#fffaf3] to-[#fce5ec] border-2 border-dashed border-rose-300/90 flex flex-col items-center justify-center text-center transition"
+            >
+              <div class="w-14 h-14 rounded-full bg-white shadow-sm border border-rose-200 flex items-center justify-center text-2xl mb-2.5">
+                📷
+              </div>
+              <p class="font-hand text-2xl font-bold text-rose-900 leading-tight">
+                Birthday Photo 🤍
+              </p>
+              <p class="mt-1.5 text-xs font-semibold text-rose-800 bg-white/90 px-3 py-1 rounded-full border border-rose-200/80 shadow-xs">
+                Tap to add Birthday Photo 📷
+              </p>
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    // Polaroid Photo Area for each of the 5 Memories
+    function renderPhotoArea(step, idx, isMini = false) {
+      const canEdit = !READ_ONLY;
+      if (step.photo) {
+        return `
+          <div class="relative w-full ${isMini ? 'aspect-square' : 'aspect-[4/4.2]'} rounded-xl overflow-hidden bg-rose-50 group">
+            <img
+              src="${step.photo}"
+              alt="Memory ${step.id}"
+              class="w-full h-full object-cover transition duration-500 group-hover:scale-[1.03]"
+            />
+            ${
+              canEdit && !isMini
+                ? `
+              <button
+                type="button"
+                data-quick-upload="${idx}"
+                class="quick-upload-trigger absolute top-3 right-3 px-3 py-1.5 rounded-full bg-white/90 hover:bg-white text-rose-900 text-xs font-semibold shadow-md border border-rose-200/80 flex items-center gap-1.5 transition cursor-pointer"
+                title="Change photo for Memory ${step.id}"
+              >
+                <span>📷</span>
+                <span>Change Photo</span>
+              </button>
+            `
+                : ''
+            }
+          </div>
+        `;
+      }
+
+      return `
+        <div
+          ${canEdit && !isMini ? `data-quick-upload="${idx}" role="button" tabindex="0"` : ''}
+          class="${canEdit && !isMini ? 'quick-upload-trigger cursor-pointer hover:border-rose-400 hover:bg-rose-50/70' : ''} relative w-full ${
+            isMini ? 'aspect-square p-3' : 'aspect-[4/4.2] p-6'
+          } rounded-xl bg-gradient-to-br from-[#fff3f5] via-[#fff9f2] to-[#fbe4ea] border-2 border-dashed border-rose-200/90 flex flex-col items-center justify-center text-center transition"
+        >
+          <div class="${isMini ? 'w-10 h-10 text-xl mb-1.5' : 'w-16 h-16 text-3xl mb-3'} rounded-full bg-white/90 shadow-sm border border-amber-200/80 flex items-center justify-center">
+            ${step.icon}
+          </div>
+          <p class="font-hand ${isMini ? 'text-lg' : 'text-2xl'} font-bold text-rose-900 leading-tight">
+            Memory ${step.id} Photo
+          </p>
+          ${
+            canEdit && !isMini
+              ? `<p class="mt-1.5 text-xs font-semibold text-rose-700/90 bg-white/85 px-3 py-1 rounded-full border border-rose-200/70">Tap to add Memory ${step.id} Photo 📷</p>`
+              : !isMini
+              ? `<p class="mt-1 text-xs text-rose-700/75">A cherished moment with Neruuu🤍</p>`
+              : ''
+          }
+        </div>
+      `;
+    }
+
+    // Step Progress Indicator (1/5 to 5/5)
+    function renderProgressDots(activeIdx) {
+      return `
+        <div class="mb-5 flex flex-col items-center gap-2">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-white/85 border border-amber-200/75 shadow-xs">
+            <span class="text-[11px] font-bold uppercase tracking-[0.16em] text-rose-800">
+              ${activeIdx + 1} / ${state.steps.length}
+            </span>
+          </div>
+          <div class="flex items-center gap-2" aria-label="Progress">
+            ${state.steps
+              .map((_, i) => {
+                const isDone = i < activeIdx;
+                const isCurrent = i === activeIdx;
+                return `
+                  <span class="h-2 rounded-full transition-all duration-300 ${
+                    isCurrent
+                      ? 'w-7 bg-gradient-to-r from-rose-600 to-amber-500 shadow-xs'
+                      : isDone
+                      ? 'w-2.5 bg-rose-400'
+                      : 'w-2 bg-rose-200/90'
+                  }"></span>
+                `;
+              })
+              .join('')}
+          </div>
+        </div>
+      `;
+    }
+
+    // Master View Renderer
+    function render() {
+      const stage = document.getElementById('app-stage');
+      if (!stage) return;
+
+      if (currentView === 'welcome') {
+        stage.innerHTML = renderWelcomeView();
+        bindWelcomeEvents();
+      } else if (currentView === 'question') {
+        stage.innerHTML = renderQuestionView(state.steps[currentStepIndex], currentStepIndex);
+        bindQuestionEvents(state.steps[currentStepIndex]);
+      } else if (currentView === 'memory') {
+        stage.innerHTML = renderMemoryView(state.steps[currentStepIndex], currentStepIndex);
+        bindMemoryEvents();
+      } else if (currentView === 'final') {
+        stage.innerHTML = renderFinalView();
+        bindFinalEvents();
+      }
+    }
+
+    // 1. Welcome Screen
+    function renderWelcomeView() {
+      return `
+        <section class="glass-card rounded-[30px] px-6 py-10 sm:px-9 sm:py-12 text-center animate-fade-slide">
+          <div class="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full bg-gradient-to-r from-rose-50 via-amber-50 to-rose-50 border border-amber-200/80 text-rose-800 text-[11px] font-bold tracking-[0.16em] uppercase mb-7">
+            <span>✨ A LITTLE SURPRISE FOR YOU ✨</span>
+          </div>
+
+          <!-- Soft Glowing Heart Medallion -->
+          <div class="mx-auto mb-7 w-28 h-28 rounded-full bg-gradient-to-br from-rose-100/90 to-amber-100/80 flex items-center justify-center p-2.5 shadow-inner border border-white">
+            <div class="animate-glow-pulse w-full h-full rounded-full bg-gradient-to-br from-[#c44564] via-[#a32846] to-[#7d1b36] flex items-center justify-center border-2 border-amber-100/80">
+              <svg class="w-11 h-11 text-white drop-shadow" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+              </svg>
+            </div>
+          </div>
+
+          <h1 class="font-display text-4xl sm:text-5xl font-bold text-rose-950 leading-[1.15] mb-4">
+            ${escapeHtml(state.title)}
+          </h1>
+
+          <p class="font-hand text-2xl sm:text-[26px] text-rose-800/90 mb-8 leading-snug">
+            ${escapeHtml(state.subtitle)}
+          </p>
+
+          <button
+            id="start-journey-btn"
+            type="button"
+            class="btn-rose-gold w-full py-4 px-6 rounded-2xl text-white font-bold text-sm sm:text-base tracking-wide flex items-center justify-center gap-2 cursor-pointer"
+          >
+            <span>Open Your Surprise 🤍</span>
+          </button>
+        </section>
+      `;
+    }
+
+    // 2A. Question Screen
+    function renderQuestionView(step, idx) {
+      const isDodgeQuestion = Boolean(step.hasDodgeNo);
+      return `
+        <section class="animate-fade-slide">
+          ${renderProgressDots(idx)}
+
+          <div id="question-card-box" class="glass-card rounded-[28px] px-6 py-8 sm:px-8 sm:py-10 text-center overflow-hidden relative">
+            <div class="mx-auto mb-5 w-14 h-14 rounded-2xl bg-gradient-to-br from-rose-50 to-amber-50 border border-amber-200/80 flex items-center justify-center text-3xl shadow-xs">
+              ${step.icon}
+            </div>
+
+            <p class="font-hand text-xl text-amber-700 font-semibold mb-2">A little question for you...</p>
+
+            <h2 class="font-display text-2xl sm:text-[30px] font-semibold text-rose-950 leading-snug mb-8">
+              ${escapeHtml(step.question)}
+            </h2>
+
+            <div class="space-y-3.5 relative">
+              ${
+                isDodgeQuestion
+                  ? `
+                <button
+                  type="button"
+                  data-answer-btn="0"
+                  class="answer-option-btn btn-rose-gold w-full py-3.5 px-5 rounded-2xl text-white font-bold text-sm sm:text-base tracking-wide flex items-center justify-center gap-2 cursor-pointer"
+                >
+                  <span>${escapeHtml(step.options[0])}</span>
+                </button>
+                <div id="dodge-arena" class="relative h-[68px] flex items-center justify-center">
+                  <button
+                    id="dodge-no-btn"
+                    type="button"
+                    class="w-4/5 sm:w-3/4 py-3.5 px-5 rounded-2xl bg-white/95 text-rose-900 font-semibold text-sm sm:text-base border border-rose-200/90 shadow-xs transition-transform duration-200 cursor-pointer select-none"
+                  >
+                    ${escapeHtml(step.options[1])}
+                  </button>
+                </div>
+                <p id="dodge-hint-msg" class="text-xs font-bold text-rose-600 min-h-[20px] transition-opacity duration-200 opacity-0">
+                  Haha nice try! That 'No' button doesn't work today 😉
+                </p>
+              `
+                  : step.options
+                      .map(
+                        (opt, optIdx) => `
+                  <button
+                    type="button"
+                    data-answer-btn="${optIdx}"
+                    class="answer-option-btn w-full py-3.5 px-5 rounded-2xl bg-white/95 hover:bg-gradient-to-r hover:from-rose-50 hover:to-amber-50/70 active:scale-[0.98] text-rose-950 font-semibold text-sm sm:text-base border border-rose-200/90 hover:border-amber-300 shadow-xs transition flex items-center justify-center gap-2 cursor-pointer"
+                  >
+                    <span>${escapeHtml(opt)}</span>
+                  </button>
+                `
+                      )
+                      .join('')
+              }
+            </div>
+          </div>
+        </section>
+      `;
+    }
+
+    // 2B. Polaroid Memory Reveal Screen
+    function renderMemoryView(step, idx) {
+      const isLast = idx === state.steps.length - 1;
+      return `
+        <section class="animate-polaroid-reveal">
+          ${renderProgressDots(idx)}
+
+          <div class="polaroid-frame mb-6">
+            <div class="polaroid-tape" aria-hidden="true"></div>
+
+            ${renderPhotoArea(step, idx, false)}
+
+            <div class="pt-4 px-2 text-center">
+              <p class="font-hand text-xl sm:text-2xl text-amber-700 font-bold mb-2">
+                ${escapeHtml(step.caption)}
+              </p>
+              <blockquote class="font-display italic text-rose-950 text-base sm:text-lg leading-relaxed">
+                “${escapeHtml(step.quote)}”
+              </blockquote>
+            </div>
+          </div>
+
+          <button
+            id="next-memory-btn"
+            type="button"
+            class="btn-rose-gold w-full py-4 px-6 rounded-2xl text-white font-bold text-sm sm:text-base tracking-wide cursor-pointer"
+          >
+            ${isLast ? 'See Your Final Surprise 🤍' : 'Next Question →'}
+          </button>
+        </section>
+      `;
+    }
+
+    // 3. Final Celebration Screen
+    function renderFinalView() {
+      return `
+        <section class="animate-fade-slide space-y-6">
+          <!-- Main Celebration Card -->
+          <div class="glass-card rounded-[30px] px-6 py-8 sm:px-8 text-center">
+            <div class="inline-flex items-center gap-2 px-4 py-1 rounded-full bg-amber-50 border border-amber-200/80 text-amber-800 text-[11px] font-bold tracking-[0.16em] uppercase mb-4">
+              <span>🎉 CELEBRATING YOU TODAY ✨</span>
+            </div>
+
+            <h2 class="font-display text-4xl sm:text-5xl font-bold text-rose-950 leading-tight mb-2">
+              ${escapeHtml(state.title)}
+            </h2>
+
+            <!-- Dedicated Framed Polaroid Birthday Photo -->
+            ${renderFinalHeroPhotoArea()}
+
+            <p class="text-sm sm:text-base text-rose-900/90 leading-relaxed max-w-md mx-auto mt-3">
+              ${escapeHtml(state.closingMessage)}
+            </p>
+          </div>
+
+          <!-- Horizontal Scrollable Strip of All 5 Birthday Memories -->
+          <div class="space-y-2.5">
+            <div class="flex items-center justify-between px-1">
+              <h3 class="font-hand text-2xl font-bold text-rose-950">All 5 Birthday Memories 🤍</h3>
+              <span class="text-xs text-rose-700/80 font-medium">Tap any card to read</span>
+            </div>
+
+            <div class="gallery-scroll flex gap-4 overflow-x-auto pb-3 snap-x snap-mandatory">
+              ${state.steps
+                .map(
+                  (step, idx) => `
+                <button
+                  type="button"
+                  data-open-lightbox="${idx}"
+                  class="lightbox-trigger snap-center shrink-0 w-56 text-left polaroid-frame !p-3 !pb-4 hover:-translate-y-1 transition duration-200 cursor-pointer"
+                >
+                  ${renderPhotoArea(step, idx, true)}
+                  <p class="font-hand text-lg font-bold text-amber-800 mt-2.5 truncate">
+                    ${escapeHtml(step.caption)}
+                  </p>
+                  <p class="text-xs text-rose-900/85 line-clamp-2 mt-0.5 leading-snug">
+                    “${escapeHtml(step.quote)}”
+                  </p>
+                </button>
+              `
+                )
+                .join('')}
+            </div>
+          </div>
+
+          <!-- Replay Button -->
+          <button
+            id="replay-btn"
+            type="button"
+            class="btn-rose-gold w-full py-4 px-6 rounded-2xl text-white font-bold text-sm sm:text-base tracking-wide cursor-pointer"
+          >
+            Replay from Start ↺
+          </button>
+        </section>
+      `;
+    }
+
+    // Bind quick upload triggers (disabled automatically in READ_ONLY mode)
+    function bindQuickUploadTriggers(scope = document) {
+      if (READ_ONLY) return;
+      scope.querySelectorAll('.quick-upload-trigger').forEach((el) => {
+        const triggerUpload = () => {
+          const rawTarget = el.getAttribute('data-quick-upload');
+          quickUploadTarget = rawTarget === 'final' ? 'final' : Number(rawTarget);
+          const input = document.getElementById('quick-photo-input');
+          if (input) {
+            input.value = '';
+            input.click();
+          }
+        };
+        el.addEventListener('click', triggerUpload);
+        el.addEventListener('keydown', (e) => {
+          if (e.key === 'Enter' || e.key === ' ') {
+            e.preventDefault();
+            triggerUpload();
+          }
+        });
+      });
+    }
+
+    // View Event Bindings
+    function bindWelcomeEvents() {
+      const btn = document.getElementById('start-journey-btn');
+      if (btn) {
+        btn.addEventListener('click', () => {
+          playChime('reveal');
+          currentStepIndex = 0;
+          currentView = 'question';
+          render();
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+      }
+    }
+
+    function bindQuestionEvents(step) {
+      document.querySelectorAll('.answer-option-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          playChime('reveal');
+          triggerConfettiShower(16);
+          currentView = 'memory';
+          render();
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+      });
+
+      // Playful dodging "No" button on Step 5
+      if (step && step.hasDodgeNo) {
+        const dodgeBtn = document.getElementById('dodge-no-btn');
+        const hintMsg = document.getElementById('dodge-hint-msg');
+        let dodgeCount = 0;
+        const teasingMessages = [
+          "Haha nice try! That 'No' button doesn't work today 😉",
+          'Nice try 🙈 Tap Yes 🤍',
+          'Almost got it! 😂',
+          'Only Yes is allowed today 🤍',
+        ];
+
+        const dodgeAway = (e) => {
+          if (e) e.preventDefault();
+          dodgeCount += 1;
+          playChime('playful');
+          const maxShiftX = Math.min(72, Math.floor(window.innerWidth * 0.17));
+          const dirX = dodgeCount % 2 === 0 ? -1 : 1;
+          const dx = dirX * (32 + Math.floor(Math.random() * maxShiftX));
+          const dy = (Math.random() > 0.5 ? 1 : -1) * (8 + Math.floor(Math.random() * 14));
+          const rot = dirX * (4 + Math.floor(Math.random() * 4));
+          dodgeBtn.style.transform = `translate(${dx}px, ${dy}px) rotate(${rot}deg)`;
+
+          if (hintMsg) {
+            hintMsg.textContent = teasingMessages[(dodgeCount - 1) % teasingMessages.length];
+            hintMsg.classList.remove('opacity-0');
+          }
+        };
+
+        if (dodgeBtn) {
+          dodgeBtn.addEventListener('mouseenter', dodgeAway);
+          dodgeBtn.addEventListener('touchstart', dodgeAway, { passive: false });
+          dodgeBtn.addEventListener('click', dodgeAway);
+        }
+      }
+    }
+
+    function bindMemoryEvents() {
+      const nextBtn = document.getElementById('next-memory-btn');
+      if (nextBtn) {
+        nextBtn.addEventListener('click', () => {
+          if (currentStepIndex < state.steps.length - 1) {
+            playChime('soft');
+            currentStepIndex += 1;
+            currentView = 'question';
+            render();
+          } else {
+            playChime('celebrate');
+            currentView = 'final';
+            render();
+            triggerConfettiShower(40);
+          }
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+      }
+
+      bindQuickUploadTriggers(document.getElementById('app-stage'));
+    }
+
+    function bindFinalEvents() {
+      const replayBtn = document.getElementById('replay-btn');
+      if (replayBtn) {
+        replayBtn.addEventListener('click', () => {
+          playChime('soft');
+          currentStepIndex = 0;
+          currentView = 'welcome';
+          render();
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+      }
+
+      bindQuickUploadTriggers(document.getElementById('app-stage'));
+
+      document.querySelectorAll('.lightbox-trigger').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const idx = Number(btn.getAttribute('data-open-lightbox'));
+          openLightbox(idx);
+        });
+      });
+    }
+
+    // Lightbox Modal for reading full Polaroid memory on Final Page
+    function openLightbox(idx) {
+      const step = state.steps[idx];
+      if (!step) return;
+      const modal = document.getElementById('lightbox-modal');
+      const content = document.getElementById('lightbox-content');
+      playChime('soft');
+
+      content.innerHTML = `
+        <div class="polaroid-frame relative">
+          <button
+            id="close-lightbox-btn"
+            type="button"
+            aria-label="Close photo preview"
+            class="absolute -top-3 -right-3 w-9 h-9 rounded-full bg-white text-rose-900 shadow-lg border border-rose-200 font-bold flex items-center justify-center cursor-pointer z-10"
+          >
+            ✕
+          </button>
+          ${renderPhotoArea(step, idx, false)}
+          <div class="pt-4 px-2 text-center">
+            <p class="font-hand text-2xl font-bold text-amber-700 mb-1.5">${escapeHtml(step.caption)}</p>
+            <p class="font-display italic text-rose-950 text-base leading-relaxed">“${escapeHtml(step.quote)}”</p>
+          </div>
+        </div>
+      `;
+
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+
+      document.getElementById('close-lightbox-btn')?.addEventListener('click', closeLightbox);
+      bindQuickUploadTriggers(content);
+    }
+
+    function closeLightbox() {
+      const modal = document.getElementById('lightbox-modal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    // Quick Photo Upload Handler
+    const quickPhotoInput = document.getElementById('quick-photo-input');
+    quickPhotoInput.addEventListener('change', async (e) => {
+      const file = e.target.files && e.target.files[0];
+      if (!file || quickUploadTarget === null) return;
+
+      try {
+        const compressed = await compressImageFile(file);
+        if (quickUploadTarget === 'final') {
+          state.finalPhoto = compressed;
+          saveState();
+          playChime('reveal');
+          showToast('Birthday Photo added to Final Page 🤍');
+          render();
+        } else {
+          state.steps[quickUploadTarget].photo = compressed;
+          saveState();
+          playChime('reveal');
+          showToast(`Memory ${quickUploadTarget + 1} photo added 🤍`);
+          render();
+          const lb = document.getElementById('lightbox-modal');
+          if (lb && !lb.classList.contains('hidden')) {
+            openLightbox(quickUploadTarget);
+          }
+        }
+      } catch (err) {
+        showToast(err.message || 'Could not upload photo', true);
+      }
+    });
+
+    // Customize / Add Photos Drawer
+    const customizeModal = document.getElementById('customize-modal');
+    const openEditBtn = document.getElementById('open-edit-btn');
+    const closeEditBtn = document.getElementById('close-edit-btn');
+    const saveChangesBtn = document.getElementById('save-changes-btn');
+    const resetDefaultsBtn = document.getElementById('reset-defaults-btn');
+    const downloadHtmlBtn = document.getElementById('download-html-btn');
+
+    function renderFinalPhotoEditor() {
+      const slot = document.getElementById('final-photo-editor-slot');
+      if (!slot) return;
+      const hasPhoto = Boolean(state.finalPhoto);
+
+      slot.innerHTML = `
+        <div class="flex items-center justify-between gap-2 pb-2 border-b border-rose-100">
+          <div>
+            <p class="text-[11px] font-bold uppercase tracking-wider text-rose-700">Featured Hero Photo ✨</p>
+            <h3 class="text-sm font-bold text-rose-950">Final Page Photo (Happy Birthday Neruuu🤍)</h3>
+          </div>
+          ${
+            hasPhoto
+              ? `<button id="remove-final-photo-btn" type="button" class="text-xs font-semibold text-rose-600 hover:text-rose-800 underline cursor-pointer">Remove</button>`
+              : `<span class="text-[11px] font-medium text-rose-400">Not added yet</span>`
+          }
+        </div>
+        <div class="flex items-center gap-3.5">
+          <div class="w-20 h-20 rounded-xl overflow-hidden bg-rose-50 border border-rose-200 shrink-0 flex items-center justify-center shadow-xs">
+            ${
+              hasPhoto
+                ? `<img src="${state.finalPhoto}" alt="Final Page Birthday Photo" class="w-full h-full object-cover" />`
+                : `<span class="text-2xl">📷</span>`
+            }
+          </div>
+          <div class="flex-1 min-w-0 space-y-2">
+            <p class="text-xs text-rose-800/85 leading-snug">
+              Appears right inside the main <strong>Happy Birthday Neruuu🤍</strong> celebration card.
+            </p>
+            <label class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-rose-100 hover:bg-rose-200 text-rose-950 text-xs font-bold transition cursor-pointer">
+              <span>${hasPhoto ? 'Change Photo 📷' : 'Upload Photo 📷'}</span>
+              <input id="modal-final-photo-input" type="file" accept="image/*" class="hidden" />
+            </label>
+          </div>
+        </div>
+      `;
+
+      const input = document.getElementById('modal-final-photo-input');
+      if (input) {
+        input.addEventListener('change', async (e) => {
+          const file = e.target.files && e.target.files[0];
+          if (!file) return;
+          try {
+            const compressed = await compressImageFile(file);
+            state.finalPhoto = compressed;
+            saveState();
+            renderFinalPhotoEditor();
+            render();
+            playChime('reveal');
+            showToast('Final Page Birthday Photo updated 🤍');
+          } catch (err) {
+            showToast(err.message || 'Could not process image', true);
+          }
+        });
+      }
+
+      const removeBtn = document.getElementById('remove-final-photo-btn');
+      if (removeBtn) {
+        removeBtn.addEventListener('click', () => {
+          state.finalPhoto = null;
+          saveState();
+          renderFinalPhotoEditor();
+          render();
+          showToast('Removed Final Page Birthday Photo');
+        });
+      }
+    }
+
+    function renderMemoriesEditor() {
+      const list = document.getElementById('memories-editor-list');
+      list.innerHTML = state.steps
+        .map((step, idx) => {
+          const previewSrc = step.photo;
+          return `
+            <div class="p-4 rounded-2xl bg-white border border-rose-100 shadow-xs space-y-3" data-editor-card="${idx}">
+              <div class="flex items-center justify-between gap-2 pb-2 border-b border-rose-100/80">
+                <span class="text-xs font-bold text-rose-900 uppercase tracking-wider">Memory 0${step.id}</span>
+                ${
+                  previewSrc
+                    ? `<button type="button" data-remove-photo="${idx}" class="remove-photo-btn text-[11px] font-semibold text-rose-600 hover:text-rose-800 underline cursor-pointer">Remove Photo</button>`
+                    : `<span class="text-[11px] text-rose-400">No photo yet</span>`
+                }
+              </div>
+
+              <!-- Photo Upload Row -->
+              <div class="flex items-center gap-3">
+                <div class="w-16 h-16 rounded-xl overflow-hidden bg-rose-50 border border-rose-200/80 shrink-0 flex items-center justify-center">
+                  ${
+                    previewSrc
+                      ? `<img src="${previewSrc}" alt="Thumb ${step.id}" class="w-full h-full object-cover" />`
+                      : `<span class="text-xl">${step.icon}</span>`
+                  }
+                </div>
+                <div class="flex-1 min-w-0">
+                  <label class="block text-xs font-semibold text-rose-900 mb-1">Memory ${step.id} Photo</label>
+                  <input
+                    type="file"
+                    accept="image/*"
+                    data-modal-photo="${idx}"
+                    class="modal-photo-input block w-full text-xs text-rose-800 file:mr-2.5 file:py-1.5 file:px-3 file:rounded-lg file:border-0 file:text-xs file:font-semibold file:bg-rose-100 file:text-rose-900 hover:file:bg-rose-200 cursor-pointer"
+                  />
+                </div>
+              </div>
+
+              <!-- Memory Title / Label -->
+              <div>
+                <label class="block text-[11px] font-semibold text-rose-800 mb-1">Memory Title</label>
+                <input
+                  type="text"
+                  data-edit-caption="${idx}"
+                  value="${escapeHtml(step.caption)}"
+                  class="auto-save-input w-full px-3 py-2 rounded-xl border border-rose-200 bg-rose-50/30 text-xs text-rose-950 focus:outline-none focus:ring-2 focus:ring-rose-300"
+                />
+              </div>
+
+              <!-- Question Input -->
+              <div>
+                <label class="block text-[11px] font-semibold text-rose-800 mb-1">Question</label>
+                <input
+                  type="text"
+                  data-edit-question="${idx}"
+                  value="${escapeHtml(step.question)}"
+                  class="auto-save-input w-full px-3 py-2 rounded-xl border border-rose-200 bg-rose-50/30 text-xs text-rose-950 focus:outline-none focus:ring-2 focus:ring-rose-300"
+                />
+              </div>
+
+              <!-- Option Buttons -->
+              <div class="grid grid-cols-2 gap-2">
+                <div>
+                  <label class="block text-[11px] font-semibold text-rose-800 mb-1">Option 1</label>
+                  <input
+                    type="text"
+                    data-edit-opt1="${idx}"
+                    value="${escapeHtml(step.options[0] || '')}"
+                    class="auto-save-input w-full px-2.5 py-1.5 rounded-xl border border-rose-200 bg-rose-50/30 text-xs text-rose-950 focus:outline-none focus:ring-2 focus:ring-rose-300"
+                  />
+                </div>
+                <div>
+                  <label class="block text-[11px] font-semibold text-rose-800 mb-1">Option 2${step.hasDodgeNo ? ' (Dodging)' : ''}</label>
+                  <input
+                    type="text"
+                    data-edit-opt2="${idx}"
+                    value="${escapeHtml(step.options[1] || '')}"
+                    class="auto-save-input w-full px-2.5 py-1.5 rounded-xl border border-rose-200 bg-rose-50/30 text-xs text-rose-950 focus:outline-none focus:ring-2 focus:ring-rose-300"
+                  />
+                </div>
+              </div>
+
+              <!-- Quote Textarea -->
+              <div>
+                <label class="block text-[11px] font-semibold text-rose-800 mb-1">Quote (shown under Polaroid)</label>
+                <textarea
+                  rows="3"
+                  data-edit-quote="${idx}"
+                  class="auto-save-input w-full px-3 py-2 rounded-xl border border-rose-200 bg-rose-50/30 text-xs text-rose-950 focus:outline-none focus:ring-2 focus:ring-rose-300"
+                >${escapeHtml(step.quote)}</textarea>
+              </div>
+            </div>
+          `;
+        })
+        .join('');
+
+      // Photo upload handlers inside modal
+      list.querySelectorAll('.modal-photo-input').forEach((input) => {
+        input.addEventListener('change', async (e) => {
+          const idx = Number(input.getAttribute('data-modal-photo'));
+          const file = e.target.files && e.target.files[0];
+          if (!file) return;
+          try {
+            const compressed = await compressImageFile(file);
+            state.steps[idx].photo = compressed;
+            saveState();
+            renderMemoriesEditor();
+            render();
+            playChime('soft');
+            showToast(`Memory ${idx + 1} photo saved ✨`);
+          } catch (err) {
+            showToast(err.message || 'Could not process image', true);
+          }
+        });
+      });
+
+      // Remove photo handlers inside modal
+      list.querySelectorAll('.remove-photo-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const idx = Number(btn.getAttribute('data-remove-photo'));
+          state.steps[idx].photo = null;
+          saveState();
+          renderMemoriesEditor();
+          render();
+          showToast(`Removed photo from Memory ${idx + 1}`);
+        });
+      });
+
+      // Auto-save text edits immediately to localStorage
+      list.querySelectorAll('.auto-save-input').forEach((el) => {
+        el.addEventListener('input', () => {
+          collectModalEditsIntoState();
+          saveState();
+        });
+      });
+    }
+
+    function openCustomizeModal() {
+      document.getElementById('edit-title').value = state.title;
+      document.getElementById('edit-subtitle').value = state.subtitle;
+      document.getElementById('edit-closing').value = state.closingMessage;
+      renderFinalPhotoEditor();
+      renderMemoriesEditor();
+      customizeModal.classList.remove('hidden');
+      customizeModal.classList.add('flex');
+    }
+
+    function closeCustomizeModal() {
+      customizeModal.classList.add('hidden');
+      customizeModal.classList.remove('flex');
+      render();
+    }
+
+    function collectModalEditsIntoState() {
+      const t = document.getElementById('edit-title')?.value.trim();
+      const sub = document.getElementById('edit-subtitle')?.value.trim();
+      const closeMsg = document.getElementById('edit-closing')?.value.trim();
+      if (t) state.title = t;
+      if (sub) state.subtitle = sub;
+      if (closeMsg) state.closingMessage = closeMsg;
+
+      state.steps.forEach((step, idx) => {
+        const capVal = document.querySelector(`[data-edit-caption="${idx}"]`)?.value.trim();
+        const qVal = document.querySelector(`[data-edit-question="${idx}"]`)?.value.trim();
+        const o1 = document.querySelector(`[data-edit-opt1="${idx}"]`)?.value.trim();
+        const o2 = document.querySelector(`[data-edit-opt2="${idx}"]`)?.value.trim();
+        const quoteVal = document.querySelector(`[data-edit-quote="${idx}"]`)?.value.trim();
+
+        if (capVal) step.caption = capVal;
+        if (qVal) step.question = qVal;
+        if (o1) step.options[0] = o1;
+        if (o2) step.options[1] = o2;
+        if (quoteVal) step.quote = quoteVal;
+      });
+    }
+
+    // Export standalone Happy-Birthday-Neruuu.html with READ_ONLY = true & all photos embedded
+    function downloadReadyToShareHTML() {
+      try {
+        collectModalEditsIntoState();
+        saveState();
+
+        const docClone = document.documentElement.cloneNode(true);
+
+        // Clean runtime DOM elements from cloned document
+        const amb = docClone.querySelector('#ambient-layer');
+        if (amb) amb.innerHTML = '';
+        const stage = docClone.querySelector('#app-stage');
+        if (stage) stage.innerHTML = '';
+        const toast = docClone.querySelector('#toast-container');
+        if (toast) toast.innerHTML = '';
+        const modal = docClone.querySelector('#customize-modal');
+        if (modal) {
+          modal.classList.add('hidden');
+          modal.classList.remove('flex');
+        }
+        const lb = docClone.querySelector('#lightbox-modal');
+        if (lb) {
+          lb.classList.add('hidden');
+          lb.classList.remove('flex');
+        }
+        docClone.querySelectorAll('.confetti-piece').forEach((el) => el.remove());
+
+        // Inject embedded config + READ_ONLY = true
+        const scriptEl = docClone.querySelector('#app-script');
+        if (scriptEl) {
+          const safeJson = JSON.stringify(state).replace(/<\/script/gi, '<\\/script');
+          let scriptText = scriptEl.textContent;
+          scriptText = scriptText.replace(
+            /\/\*__EMBEDDED_CONFIG_START__\*\/[\s\S]*?\/\*__EMBEDDED_CONFIG_END__\*\//,
+            `/*__EMBEDDED_CONFIG_START__*/${safeJson}/*__EMBEDDED_CONFIG_END__*/`
+          );
+          scriptText = scriptText.replace(
+            /\/\*__READ_ONLY_START__\*\/[\s\S]*?\/\*__READ_ONLY_END__\*\//,
+            `/*__READ_ONLY_START__*/true/*__READ_ONLY_END__*/`
+          );
+          scriptEl.textContent = scriptText;
+        }
+
+        const fullHtml = '<!DOCTYPE html>\n' + docClone.outerHTML;
+        const blob = new Blob([fullHtml], { type: 'text/html;charset=utf-8' });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = 'Happy-Birthday-Neruuu.html';
+        document.body.appendChild(a);
+        a.click();
+        a.remove();
+        setTimeout(() => URL.revokeObjectURL(url), 1500);
+
+        playChime('celebrate');
+        showToast('Downloaded Happy-Birthday-Neruuu.html 💾');
+      } catch (err) {
+        console.error('Export failed:', err);
+        showToast('Could not export HTML file', true);
+      }
+    }
+
+    // Wire up global listeners
+    openEditBtn.addEventListener('click', openCustomizeModal);
+    closeEditBtn.addEventListener('click', closeCustomizeModal);
+    customizeModal.addEventListener('click', (e) => {
+      if (e.target === customizeModal) closeCustomizeModal();
+    });
+
+    ['edit-title', 'edit-subtitle', 'edit-closing'].forEach((id) => {
+      document.getElementById(id)?.addEventListener('input', () => {
+        collectModalEditsIntoState();
+        saveState();
+      });
+    });
+
+    document.getElementById('lightbox-modal').addEventListener('click', (e) => {
+      if (e.target.id === 'lightbox-modal') closeLightbox();
+    });
+
+    saveChangesBtn.addEventListener('click', () => {
+      collectModalEditsIntoState();
+      if (saveState()) {
+        playChime('reveal');
+        showToast('All changes saved 🤍');
+      }
+      closeCustomizeModal();
+    });
+
+    resetDefaultsBtn.addEventListener('click', () => {
+      state = cloneObj(DEFAULT_STATE);
+      try {
+        localStorage.removeItem(STORAGE_KEY);
+      } catch (_) {}
+      document.getElementById('edit-title').value = state.title;
+      document.getElementById('edit-subtitle').value = state.subtitle;
+      document.getElementById('edit-closing').value = state.closingMessage;
+      renderFinalPhotoEditor();
+      renderMemoriesEditor();
+      render();
+      showToast('Reset to default questions & quotes ✨');
+    });
+
+    downloadHtmlBtn.addEventListener('click', downloadReadyToShareHTML);
+
+    // Sound Toggle
+    const soundToggleBtn = document.getElementById('sound-toggle-btn');
+    const iconSoundOn = document.getElementById('icon-sound-on');
+    const iconSoundOff = document.getElementById('icon-sound-off');
+    const soundLabel = document.getElementById('sound-label');
+
+    soundToggleBtn.addEventListener('click', () => {
+      soundEnabled = !soundEnabled;
+      iconSoundOn.classList.toggle('hidden', !soundEnabled);
+      iconSoundOff.classList.toggle('hidden', soundEnabled);
+      if (soundLabel) soundLabel.textContent = soundEnabled ? 'Sound On' : 'Muted';
+      if (soundEnabled) playChime('soft');
+    });
+
+    // Initialize App
+    window.addEventListener('DOMContentLoaded', () => {
+      if (READ_ONLY && openEditBtn) {
+        openEditBtn.classList.add('hidden');
+      }
+
+      render();
+
+      // Gentle ambient hearts & sparkles
+      for (let i = 0; i < 8; i++) {
+        setTimeout(() => spawnAmbientParticle(), i * 450);
+      }
+      setInterval(() => spawnAmbientParticle(), 1150);
+    });
+  </script>
+</body>
+</html>
